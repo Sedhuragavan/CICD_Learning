@@ -1,7 +1,7 @@
-name:exampleWorkflow
-on:push 
+name: exampleWorkflow
+on: push
 jobs:
   jobHello:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Hi I am printing from Ubuntu"    
+      - run: echo "Hi I am printing from Ubuntu"
