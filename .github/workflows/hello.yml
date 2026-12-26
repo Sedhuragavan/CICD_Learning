@@ -7,4 +7,5 @@ jobs:
       - run: echo "Hi I am printing from Ubuntu"
       - run: ls -la
       - uses: actions/checkout@v4
+      - run: cat missing.txt
       - run: ls -la
